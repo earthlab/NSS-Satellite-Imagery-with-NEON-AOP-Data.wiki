@@ -1,4 +1,5 @@
 Images from the whiteboard discussion
 
-[[images/20191016_145711.jpg]]
-[[images/20191016_145722.jpg]]
+
+![wb1](https://github.com/earthlab/NSS-Satellite-Imagery-with-NEON-AOP-Data/blob/master/images/20191016_145711.jpg)
+![wb2](https://github.com/earthlab/NSS-Satellite-Imagery-with-NEON-AOP-Data/blob/master/images/20191016_145722.jpg)
